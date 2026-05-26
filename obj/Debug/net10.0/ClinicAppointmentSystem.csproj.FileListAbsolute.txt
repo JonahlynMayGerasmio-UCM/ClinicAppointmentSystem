@@ -1,0 +1,14 @@
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\obj\Debug\net10.0\ClinicAppointmentSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\obj\Debug\net10.0\ClinicAppointmentSystem.AssemblyInfoInputs.cache
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\obj\Debug\net10.0\ClinicAppointmentSystem.AssemblyInfo.cs
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\obj\Debug\net10.0\ClinicAppointmentSystem.csproj.CoreCompileInputs.cache
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\bin\Debug\net10.0\ClinicAppointmentSystem.exe
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\bin\Debug\net10.0\ClinicAppointmentSystem.deps.json
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\bin\Debug\net10.0\ClinicAppointmentSystem.runtimeconfig.json
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\bin\Debug\net10.0\ClinicAppointmentSystem.dll
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\bin\Debug\net10.0\ClinicAppointmentSystem.pdb
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\obj\Debug\net10.0\ClinicAppointmentSystem.dll
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\obj\Debug\net10.0\refint\ClinicAppointmentSystem.dll
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\obj\Debug\net10.0\ClinicAppointmentSystem.pdb
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\obj\Debug\net10.0\ClinicAppointmentSystem.genruntimeconfig.cache
+C:\Users\Jonahlyn Gerasmio\MyApp\ClinicAppointmentSystem\obj\Debug\net10.0\ref\ClinicAppointmentSystem.dll
